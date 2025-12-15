@@ -1,4 +1,13 @@
-I liked this font since i first tried Slackware linux way back in the dark ages. Tried to make it a TTF font, but I'm a n00b. Therefore my updated is called cybercafe-n00b.
+I liked this font since i first tried Slackware linux way back in the dark ages. Tried to make it a TTF font, but I'm a n00b. 
+Therefore my updated is called cybercafe-n00b.
+Things I did:
+Convert from raw fnt format to fnt
+convert from fnt to ttf
+noticed the sizes and spacing was wrong, and fixed it as much as i could
+smoothed out all the pixelated vectors. at first i was stylizing them, then got lazy halfway through the capital letters, and started just making them look like the original.
+i know it's crap, thats why i left you the sfd file so you can do it in fontforge yourself.
+
+
 Here is the original readme for the original font, which is located in the junk folder:
 
 
